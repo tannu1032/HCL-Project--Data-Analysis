@@ -1,0 +1,72 @@
+{
+  "pipeline_run_at": "2026-12-23T17:33:36",
+  "source_file": "data/raw/retail_sales_raw.csv",
+  "verification_engine": "Node.js 24 + node:sqlite (1:1 parity with Python pandas & Oracle SQL scripts)",
+  "raw_row_count": 5164,
+  "raw_non_numeric_sales": 44,
+  "raw_negative_sales_count": 81,
+  "raw_negative_qty_count": 26,
+  "exact_duplicates_removed": 164,
+  "business_key_duplicates_removed": 0,
+  "raw_null_counts": {
+    "order_line_id": 0,
+    "order_id": 0,
+    "order_date": 34,
+    "ship_date": 0,
+    "ship_mode": 0,
+    "customer_id": 46,
+    "customer_name": 46,
+    "segment": 0,
+    "country": 0,
+    "region": 74,
+    "state": 0,
+    "city": 0,
+    "product_id": 0,
+    "category": 0,
+    "sub_category": 0,
+    "product_name": 47,
+    "unit_price": 0,
+    "quantity": 0,
+    "discount": 0,
+    "sales_amount": 22,
+    "profit": 0
+  },
+  "fixes_applied": {
+    "region_casing_trimmed": 55,
+    "region_imputed_from_state": 70,
+    "product_name_imputed_from_id": 45,
+    "customer_id_imputed_unknown": 44,
+    "dates_reformatted_to_iso": 116,
+    "discount_outliers_normalized": 23,
+    "sales_recomputed_from_price_qty": 44
+  },
+  "quarantined_breakdown": {
+    "MISSING_ORDER_DATE": 32,
+    "INVALID_ORDER_DATE": 35,
+    "NEGATIVE_OR_INVALID_QTY": 25,
+    "NEGATIVE_OR_ZERO_SALES": 54
+  },
+  "total_quarantined_rows": 146,
+  "clean_row_count": 4854,
+  "retention_rate_pct": 94,
+  "star_schema_counts": {
+    "dim_date": 1081,
+    "dim_customer": 521,
+    "dim_product": 32,
+    "dim_geography": 25,
+    "fact_sales": 4854
+  },
+  "reconciliation": {
+    "raw_sales_sum_all_numeric": 6293472.38,
+    "raw_sales_sum_positive_only": 6377640.5,
+    "cleaned_csv_row_count": 4854,
+    "cleaned_csv_sales_total": 6100264.24,
+    "sql_dw_row_count": 4854,
+    "sql_dw_sales_total": 6100264.24,
+    "row_count_match": true,
+    "sales_variance_abs": 0,
+    "sales_variance_pct": 0,
+    "tolerance_pct": 0.1,
+    "status": "PASS"
+  }
+}

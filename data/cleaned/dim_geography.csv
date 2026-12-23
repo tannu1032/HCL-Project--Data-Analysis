@@ -1,0 +1,26 @@
+geo_key,country,region,state,city
+1,United States,Central,IL,Chicago
+2,United States,Central,MI,Detroit
+3,United States,Central,MN,Minneapolis
+4,United States,Central,OH,Columbus
+5,United States,Central,TX,Dallas
+6,United States,Central,TX,Houston
+7,United States,East,MA,Boston
+8,United States,East,MD,Baltimore
+9,United States,East,NJ,Newark
+10,United States,East,NY,New York City
+11,United States,East,PA,Philadelphia
+12,United States,East,VA,Richmond
+13,United States,South,FL,Miami
+14,United States,South,FL,Tampa
+15,United States,South,GA,Atlanta
+16,United States,South,LA,New Orleans
+17,United States,South,NC,Charlotte
+18,United States,South,TN,Nashville
+19,United States,West,AZ,Phoenix
+20,United States,West,CA,Los Angeles
+21,United States,West,CA,San Diego
+22,United States,West,CA,San Francisco
+23,United States,West,CO,Denver
+24,United States,West,OR,Portland
+25,United States,West,WA,Seattle

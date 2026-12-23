@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="980" height="560" fill="#f8fafc" rx="12"/>
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Retail Sales Performance — Star Schema (1 Fact + 4 Dimensions)</text>
+  <text x="490" y="54" text-anchor="middle" font-size="12" fill="#64748b">Single-direction 1:* relationships • Order-line grain • Reconciled 4,854 rows ($6,100,264.24)</text>
+
+  <!-- Relationship lines -->
+  <line x1="255" y1="185" x2="365" y2="250" stroke="#2563eb" stroke-width="2.2"/>
+  <line x1="725" y1="185" x2="615" y2="250" stroke="#0d9488" stroke-width="2.2"/>
+  <line x1="255" y1="420" x2="365" y2="345" stroke="#4f46e5" stroke-width="2.2"/>
+  <line x1="725" y1="420" x2="615" y2="345" stroke="#d97706" stroke-width="2.2"/>
+
+  <!-- Cardinality labels -->
+  <text x="270" y="182" font-size="11" font-weight="700" fill="#2563eb">1</text>
+  <text x="348" y="246" font-size="11" font-weight="700" fill="#2563eb">*</text>
+  <text x="703" y="182" font-size="11" font-weight="700" fill="#0d9488">1</text>
+  <text x="625" y="246" font-size="11" font-weight="700" fill="#0d9488">*</text>
+  <text x="270" y="424" font-size="11" font-weight="700" fill="#4f46e5">1</text>
+  <text x="348" y="357" font-size="11" font-weight="700" fill="#4f46e5">*</text>
+  <text x="703" y="424" font-size="11" font-weight="700" fill="#d97706">1</text>
+  <text x="625" y="357" font-size="11" font-weight="700" fill="#d97706">*</text>
+
+  <!-- DIM_DATE -->
+  <g transform="translate(35,88)">
+    <rect width="220" height="190" rx="8" fill="#fff" stroke="#2563eb" stroke-width="1.8"/>
+    <rect width="220" height="32" rx="8" fill="#2563eb"/>
+    <rect y="22" width="220" height="10" fill="#2563eb"/>
+    <text x="110" y="21" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">DIM_DATE (1,081 rows)</text>
+    <text x="12" y="54" font-size="11.5" font-weight="700" fill="#0f172a">PK  date_key (YYYYMMDD)</text>
+    <text x="12" y="73" font-size="11.5" fill="#334155">UK  full_date</text>
+    <text x="12" y="92" font-size="11.5" fill="#334155">cal_year (2023–2025)</text>
+    <text x="12" y="111" font-size="11.5" fill="#334155">cal_quarter (Q1–Q4)</text>
+    <text x="12" y="130" font-size="11.5" fill="#334155">cal_month / month_name</text>
+    <text x="12" y="149" font-size="11.5" fill="#334155">year_month (YYYY-MM)</text>
+    <text x="12" y="168" font-size="11.5" fill="#334155">day_of_week / is_weekend</text>
+  </g>
+
+  <!-- DIM_PRODUCT -->
+  <g transform="translate(725,88)">
+    <rect width="220" height="152" rx="8" fill="#fff" stroke="#0d9488" stroke-width="1.8"/>
+    <rect width="220" height="32" rx="8" fill="#0d9488"/>
+    <rect y="22" width="220" height="10" fill="#0d9488"/>
+    <text x="110" y="21" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">DIM_PRODUCT (32 rows)</text>
+    <text x="12" y="54" font-size="11.5" font-weight="700" fill="#0f172a">PK  product_key</text>
+    <text x="12" y="73" font-size="11.5" fill="#334155">UK  product_id</text>
+    <text x="12" y="92" font-size="11.5" fill="#334155">product_name</text>
+    <text x="12" y="111" font-size="11.5" fill="#334155">category (3 values)</text>
+    <text x="12" y="130" font-size="11.5" fill="#334155">sub_category (16 values)</text>
+  </g>
+
+  <!-- DIM_CUSTOMER -->
+  <g transform="translate(35,345)">
+    <rect width="220" height="135" rx="8" fill="#fff" stroke="#4f46e5" stroke-width="1.8"/>
+    <rect width="220" height="32" rx="8" fill="#4f46e5"/>
+    <rect y="22" width="220" height="10" fill="#4f46e5"/>
+    <text x="110" y="21" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">DIM_CUSTOMER (521 rows)</text>
+    <text x="12" y="54" font-size="11.5" font-weight="700" fill="#0f172a">PK  customer_key</text>
+    <text x="12" y="73" font-size="11.5" fill="#334155">UK  customer_id</text>
+    <text x="12" y="92" font-size="11.5" fill="#334155">customer_name</text>
+    <text x="12" y="111" font-size="11.5" fill="#334155">segment (Consumer/Corp/HO)</text>
+  </g>
+
+  <!-- DIM_GEOGRAPHY -->
+  <g transform="translate(725,345)">
+    <rect width="220" height="152" rx="8" fill="#fff" stroke="#d97706" stroke-width="1.8"/>
+    <rect width="220" height="32" rx="8" fill="#d97706"/>
+    <rect y="22" width="220" height="10" fill="#d97706"/>
+    <text x="110" y="21" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">DIM_GEOGRAPHY (25 rows)</text>
+    <text x="12" y="54" font-size="11.5" font-weight="700" fill="#0f172a">PK  geo_key</text>
+    <text x="12" y="73" font-size="11.5" fill="#334155">country (United States)</text>
+    <text x="12" y="92" font-size="11.5" fill="#334155">region (W / E / C / S)</text>
+    <text x="12" y="111" font-size="11.5" fill="#334155">state</text>
+    <text x="12" y="130" font-size="11.5" fill="#334155">city</text>
+  </g>
+
+  <!-- FACT_SALES (Center) -->
+  <g transform="translate(365,135)">
+    <rect width="250" height="325" rx="10" fill="#fff" stroke="#0f172a" stroke-width="2.4"/>
+    <rect width="250" height="38" rx="10" fill="#0f172a"/>
+    <rect y="26" width="250" height="12" fill="#0f172a"/>
+    <text x="125" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">FACT_SALES (4,854 rows)</text>
+    <text x="14" y="60" font-size="11.5" font-weight="700" fill="#0f172a">PK  order_line_id</text>
+    <text x="14" y="79" font-size="11.5" fill="#334155">order_id (3,216 distinct)</text>
+    <line x1="12" y1="88" x2="238" y2="88" stroke="#e2e8f0"/>
+    <text x="14" y="106" font-size="11.5" font-weight="600" fill="#2563eb">FK  date_key → DIM_DATE</text>
+    <text x="14" y="125" font-size="11.5" font-weight="600" fill="#4f46e5">FK  customer_key → DIM_CUSTOMER</text>
+    <text x="14" y="144" font-size="11.5" font-weight="600" fill="#0d9488">FK  product_key → DIM_PRODUCT</text>
+    <text x="14" y="163" font-size="11.5" font-weight="600" fill="#d97706">FK  geo_key → DIM_GEOGRAPHY</text>
+    <line x1="12" y1="173" x2="238" y2="173" stroke="#e2e8f0"/>
+    <text x="14" y="191" font-size="11.5" fill="#334155">ship_date / ship_mode / ship_days</text>
+    <text x="14" y="210" font-size="11.5" fill="#334155">unit_price  (≥ 0)</text>
+    <text x="14" y="229" font-size="11.5" fill="#334155">quantity    (&gt; 0)</text>
+    <text x="14" y="248" font-size="11.5" fill="#334155">discount    (0.00–0.90)</text>
+    <text x="14" y="268" font-size="12" font-weight="700" fill="#059669">sales_amount (&gt; 0)  $6.10M</text>
+    <text x="14" y="288" font-size="12" font-weight="700" fill="#0f172a">profit               $766.7K</text>
+    <text x="14" y="309" font-size="10.5" fill="#64748b">Checked constraints + 5 B-tree indexes</text>
+  </g>
+
+  <text x="490" y="534" text-anchor="middle" font-size="11" fill="#64748b">Hierarchies: Time (Year → Quarter → Month → Day)  •  Geography (Region → State → City)  •  Product (Category → Sub-Category → Product)</text>
+</svg>

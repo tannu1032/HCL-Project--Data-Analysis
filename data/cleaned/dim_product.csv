@@ -1,0 +1,33 @@
+product_key,product_id,product_name,category,sub_category
+1,FUR-BO-2006,Metro Steel 5-Tier Bookcase,Furniture,Bookcases
+2,FUR-BO-2007,Walnut Classic Library Rack,Furniture,Bookcases
+3,FUR-CH-2001,ErgoFlex Mesh Executive Chair,Furniture,Chairs
+4,FUR-CH-2002,ComfortBack Task Chair,Furniture,Chairs
+5,FUR-CH-2003,Nordic Lounge Visitor Chair,Furniture,Chairs
+6,FUR-FU-2008,LumiGlow LED Desk Lamp,Furniture,Furnishings
+7,FUR-FU-2009,Acoustic Wall Panel Kit (6pk),Furniture,Furnishings
+8,FUR-FU-2010,FloorGuard Clear Chair Mat,Furniture,Furnishings
+9,FUR-TA-2004,StandingPro Electric Desk 60in,Furniture,Tables
+10,FUR-TA-2005,OakLine Conference Table 8ft,Furniture,Tables
+11,OFF-AP-3007,BrewMaster Office Coffee Maker,Office Supplies,Appliances
+12,OFF-AP-3008,CrossCut Heavy-Duty Shredder,Office Supplies,Appliances
+13,OFF-AR-3009,ProMarker Studio Set (48pc),Office Supplies,Art
+14,OFF-BI-3001,DurableView 3-Ring Binder Pack,Office Supplies,Binders
+15,OFF-BI-3002,Fellowes Spiral Binding System,Office Supplies,Binders
+16,OFF-EN-3010,SecureSeal Security Envelopes,Office Supplies,Envelopes
+17,OFF-FA-3012,HeavyGrip Clip & Staple Bulk Box,Office Supplies,Fasteners
+18,OFF-LA-3011,ThermalShip Shipping Labels Roll,Office Supplies,Labels
+19,OFF-PA-3003,EcoBright Copy Paper Case (10rm),Office Supplies,Paper
+20,OFF-PA-3004,Premium Glossy Brochure Paper,Office Supplies,Paper
+21,OFF-ST-3005,VaultSafe Modular Filing Cabinet,Office Supplies,Storage
+22,OFF-ST-3006,StackNeat Desktop Organizer Set,Office Supplies,Storage
+23,TEC-AC-1008,LogiWave Wireless Keyboard Combo,Technology,Accessories
+24,TEC-AC-1009,HyperDock USB-C Docking Station,Technology,Accessories
+25,TEC-AC-1010,UltraView 27in 4K Monitor,Technology,Accessories
+26,TEC-CO-1006,XeroMax High-Speed Copier,Technology,Copiers
+27,TEC-CO-1007,PrintJet Desktop Copier 400,Technology,Copiers
+28,TEC-MA-1004,Canon ImageClass Laser Printer,Technology,Machines
+29,TEC-MA-1005,Epson ColorPro Multifunction,Technology,Machines
+30,TEC-PH-1001,Apex Pro 15 Smartphone,Technology,Phones
+31,TEC-PH-1002,Nova Edge 5G Handset,Technology,Phones
+32,TEC-PH-1003,ClearTalk Business VoIP Phone,Technology,Phones
